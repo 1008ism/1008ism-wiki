@@ -2,184 +2,140 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="dark" />
-    <meta
-      name="description"
-      content="A directory of public and private projects by 1008ism."
-    />
-    <title>1008ism.wiki / Projects</title>
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=VT323&display=swap"
-    />
+    <meta name="description" content="A directory of projects by 1008ism." />
+    <title>Projects · 1008ism.wiki</title>
     <style>
       :root {
         color-scheme: dark;
-        --green: #b6f785;
-        --rule: #39433e;
-        --link: #82e0ec;
-      }
-      * {
-        box-sizing: border-box;
-      }
-      body {
-        background: #0c100f;
-        color: #d0d7cf;
-        margin: 0 auto;
-        width: min(1040px, 91%);
-        padding: clamp(24px, 5vh, 60px) 0;
+        background: #121315;
+        color: #c2c3c7;
         font:
-          18px/1.4 "Courier New",
+          16px/1.55 "Courier New",
+          Courier,
           monospace;
       }
+      body {
+        max-width: 60rem;
+        margin: 0 auto;
+        padding: clamp(2rem, 6vh, 5rem) 5vw;
+      }
       header,
-      footer,
       h2 {
         display: flex;
-        justify-content: space-between;
         align-items: baseline;
-        gap: 12px;
+      }
+      header {
+        justify-content: space-between;
+        border-bottom: 1px solid #37383c;
+        padding-bottom: 1.15rem;
       }
       h1,
       h2,
-      footer,
-      p,
       ul {
         margin: 0;
-      }
-      header {
-        flex-wrap: wrap;
-        border-bottom: 3px double #637368;
-        padding-bottom: 15px;
+        padding: 0;
       }
       h1 {
-        font:
-          normal clamp(44px, 7vw, 68px)/1 VT323,
-          monospace;
-        color: var(--green);
-        letter-spacing: -0.035em;
+        color: #f1f0eb;
+        font-size: clamp(1.45rem, 4vw, 2rem);
+        line-height: 1.15;
+        letter-spacing: -0.055em;
       }
-      h1::after {
-        content: "";
-        display: inline-block;
-        width: 0.39em;
-        height: 0.14em;
-        margin-left: 0.09em;
-        background: currentColor;
-      }
-      p,
-      footer,
-      h2 {
-        color: #a2b0a7;
-        font:
-          normal 15px/1.4 "Courier New",
-          monospace;
+      h1 span {
+        color: #a4a6ac;
+        font-weight: 400;
       }
       h2 {
-        margin: 1.6em 0 0.7em;
-        color: var(--green);
+        gap: 0.8rem;
+        margin: 2.15rem 0 0.65rem;
+        color: #a5a8b0;
+        font-size: 0.82rem;
         text-transform: uppercase;
-        letter-spacing: 0.07em;
+        letter-spacing: 0.12em;
       }
-      h2::after {
-        content: "";
-        flex: 1;
-        border-bottom: 1px dashed var(--rule);
-        align-self: center;
+      h2 span {
+        font-weight: 400;
+        letter-spacing: normal;
       }
       ul {
         list-style: none;
-        padding: 0;
       }
       li {
         display: grid;
-        grid-template-columns: 26% 1fr;
-        gap: 2%;
-        padding: 5px 0;
+        grid-template-columns: 15rem 1fr;
+        gap: 1rem;
+        padding: 0.46rem 0;
         overflow-wrap: anywhere;
+        letter-spacing: -0.02em;
       }
-      li a,
-      li strong {
-        color: #f0f3ea;
-        font-weight: normal;
-      }
-      a,
+      strong,
       li a {
-        color: var(--link);
-        text-underline-offset: 0.16em;
-        text-decoration-thickness: 1px;
+        font-weight: 700;
+        color: #ecebe7;
+      }
+      a {
+        color: #c2c3c7;
+        text-decoration: none;
+      }
+      li a {
+        color: #98d8c6;
+        place-self: start;
+      }
+      header a {
+        font-size: 0.9rem;
+      }
+      a::after {
+        content: " ↗";
+        font:
+          0.9em system-ui,
+          sans-serif;
       }
       a:hover,
       a:focus-visible {
-        color: #0c100f;
-        background: var(--link);
-        outline: 2px solid var(--link);
+        color: white;
+        text-decoration: underline;
+        text-underline-offset: 0.22em;
       }
-      li a {
-        justify-self: start;
-        align-self: start;
+      a:focus-visible {
+        outline: 1px solid #98d8c6;
+        outline-offset: 5px;
       }
-      footer {
-        border-top: 1px dashed var(--rule);
-        margin-top: 1.8em;
-        padding-top: 1em;
-        flex-wrap: wrap;
-      }
-      @supports (font-size-adjust: 1) {
-        li {
-          font:
-            24px/1.15 VT323,
-            "Courier New",
-            monospace;
-          font-size-adjust: 0.46;
-        }
-      }
-      @media (max-width: 760px) {
+      @media (max-width: 54rem) {
         li {
           grid-template-columns: 1fr;
-          gap: 2px;
-          padding: 9px 0;
+          gap: 0.12rem;
+          padding: 0.75rem 0;
         }
-        li span {
-          color: #b3bfb7;
-        }
-        header {
-          gap: 6px;
+        li + li {
+          border-top: 1px solid #26272a;
         }
         h2 {
-          margin-top: 1.3em;
-        }
-        p,
-        footer,
-        h2 {
-          font-size: 14px;
+          margin-top: 1.65rem;
+          margin-bottom: 0.4rem;
         }
       }
     </style>
   </head>
   <body>
     <header>
-      <h1>1008ism.wiki</h1>
-      <p>PROJECT INDEX / TOTAL_COUNT</p>
+      <h1>1008ism<span>.wiki</span></h1>
+      <a href="https://github.com/1008ism">GitHub</a>
     </header>
-    <main>
+    <main aria-label="Projects">
       <section>
-        <h2>Public / PUBLIC_COUNT</h2>
+        <h2>Public <span>PUBLIC_COUNT</span></h2>
         <ul>
           PROJECT_LIST
         </ul>
       </section>
       <section>
-        <h2>Private / PRIVATE_COUNT</h2>
+        <h2>Private <span>PRIVATE_COUNT</span></h2>
         <ul>
           UNLINKED_LIST
         </ul>
       </section>
     </main>
-    <footer>
-      <span>1008ism &gt; projects</span
-      ><a href="https://github.com/1008ism">github.com/1008ism</a>
-    </footer>
   </body>
 </html>

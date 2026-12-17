@@ -52,8 +52,17 @@ test("private projects have names and descriptions but no links", () => {
       entry: ["Butter Paper", "Practice typing"],
     })),
   );
-  const privateSection = page.split("Private / ")[1].split("</section>")[0];
+  const privateSection = page.split("<section>")[2].split("</section>")[0];
   assert.match(privateSection, /<strong>BookTok<\/strong>/);
   assert.doesNotMatch(privateSection, /href|https?:|<a\b/);
   assert.match(page, /github.com\/1008ism\/butter-paper/);
+});
+test("the wiki never lists itself, even with a public description", async () => {
+  const rows = await catalog(async () =>
+    ok([{ ...repo, name: "1008ism-wiki", description: "Our projects" }, repo]),
+  );
+  assert.deepEqual(
+    rows.map(({ slug }) => slug),
+    ["butter-paper"],
+  );
 });

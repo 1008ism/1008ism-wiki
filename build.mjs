@@ -20,6 +20,7 @@ export async function catalog(request = fetch) {
     for (const r of rows) {
       if (
         r.private !== false ||
+        r.name?.toLowerCase() === "1008ism-wiki" ||
         r.visibility !== "public" ||
         r.owner?.login?.toLowerCase() !== "1008ism" ||
         !/^[-.\w]+$/.test(r.name) ||
@@ -57,7 +58,6 @@ export function render(items) {
     )
     .join("\n");
   return read("template.html")
-    .replace("TOTAL_COUNT", String(items.length + unlinked.length))
     .replace("PUBLIC_COUNT", String(items.length))
     .replace("PRIVATE_COUNT", String(unlinked.length))
     .replace(/PROJECT_LIST|UNLINKED_LIST/g, (key) =>
