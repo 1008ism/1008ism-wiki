@@ -1,6 +1,8 @@
 # 1008ism.wiki
 
-Open preview.html locally for the private working copy. To regenerate it with Node 22 or later, run `node build.mjs --preview`. The optional local.json file holds unpublished descriptions. Create it with an empty JSON object on a new checkout. Never upload preview.html or local.json.
+Run `node build.mjs --preview` with Node 22 or later and open preview.html. This previews the curated public projects and unlinked descriptions. The live build checks GitHub for public projects.
+
+Everything in articles.json and unlinked.json is public. Use unlinked.json for approved display names and one-line descriptions only. Never add private repository URLs or internal notes. When a project becomes public, remove its unlinked entry and add it to articles.json.
 
 ## Publishing
 

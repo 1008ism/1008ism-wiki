@@ -1,0 +1,22 @@
+[
+  ["Agent Mailroom", "Pass tasks and updates between AI assistants."],
+  ["BookTok", "Find books by mood or genre and save your next read."],
+  ["Cinema Shelf", "Browse movies by theater, director or release year."],
+  ["Cuffed", "Connect two people by tapping their phones together."],
+  [
+    "Ethos CX Workbench",
+    "Explore support trends and test ways to improve service."
+  ],
+  ["Filmography Studio", "Turn an actor’s movie posters into a film strip."],
+  ["Flow Bridge", "Turn dictation into text for typing exercises."],
+  ["Moctale Review Desk", "Find movies on Moctale that have no reviews yet."],
+  ["Poster Scroll", "Discover movies by scrolling through their posters."],
+  [
+    "Shelf Life",
+    "Track food in your kitchen and get reminders before it expires."
+  ],
+  ["SkillTest", "Show your assessment results alongside your résumé."],
+  ["Test Paper Mode", "Compare possible answers to practice questions."],
+  ["Typing & Learning", "Practice typing, programming, grammar and logic."],
+  ["Video Clipper", "Save a clip by choosing where a video starts and stops."]
+]

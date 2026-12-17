@@ -45,3 +45,15 @@ test("errors stop deployment", async () => {
 });
 test("an empty public list contains no guides", () =>
   assert.doesNotMatch(render([]), /Butter Paper/));
+test("private projects have names and descriptions but no links", () => {
+  const page = render(
+    [repo].map((r) => ({
+      slug: r.name,
+      entry: ["Butter Paper", "Practice typing"],
+    })),
+  );
+  const privateSection = page.split("Private / ")[1].split("</section>")[0];
+  assert.match(privateSection, /<strong>BookTok<\/strong>/);
+  assert.doesNotMatch(privateSection, /href|https?:|<a\b/);
+  assert.match(page, /github.com\/1008ism\/butter-paper/);
+});
